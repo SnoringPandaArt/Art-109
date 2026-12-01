@@ -1,0 +1,70 @@
+/* css resets */
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+/*make responsive img*/
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+
+html {
+    font-size: 100%;
+}
+
+/*color pallet*/
+
+:root {
+    --bg-color-1: #111;
+    --bg-color-2: #cea4a4;
+    --font: #b6e994;
+    --accent-1: #558032;
+    --accent-2: #c4a460;
+    --dark: #222;
+
+}
+
+/* general css */
+body {
+    background-color: var(--bg-color-1);
+    color: var(--font);
+    font-size: 1.5rem;
+    line-height: 1.5;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+header {
+    padding: 5rem 1.5rem;
+}
+
+.about-content,
+.porfolio-content,
+.contact-content {
+    max-width: 60rem;
+    margin: 5rem auto;
+}
+
+.about-content h2,
+.porfolio-content h2,
+.contact-content h2 {
+    margin: 2rem 0;
+
+}
+
+
+
+
+
+
+
+footer {
+    padding: 1rem 2rem;
+}
